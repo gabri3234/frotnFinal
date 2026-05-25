@@ -1,0 +1,22 @@
+.MainContainer {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: rgba(235, 93, 11, 0.774);
+    align-items: center;
+    justify-content: flex-start;
+    padding: 35px;
+}
+
+.TitleContainer {
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.TitleContainer h1 {
+    color: #fcfcfc;
+}

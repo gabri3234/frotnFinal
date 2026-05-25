@@ -1,0 +1,23 @@
+.PaginadorContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.arrowContainer {
+    padding: 6px 12px;
+    color: rgba(0, 0, 0, 0.8);
+    font-family: sans-serif;
+}
+
+.arrowContainer p {
+    font-size: 18px;
+}
+
+.PaginaActual p {
+    font-weight: bold;
+    text-decoration: underline;
+}

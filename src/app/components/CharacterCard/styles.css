@@ -1,0 +1,29 @@
+.ContainerCharcterCard {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(243, 180, 6);
+    border-radius: 8px;
+    overflow: hidden;
+    width: 100%;
+}
+
+.ContainerCharcterCard img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.InfoConatiner {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    color: rgb(7, 0, 0);
+    gap: 5px;
+    padding: 12px;
+}
+
+.InfoConatiner h1 {
+    color: #000000;
+    font-size: 1rem;
+}
